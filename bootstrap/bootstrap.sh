@@ -50,7 +50,7 @@ systemctl reboot
 
 REMOTE_SCRIPT
 
-W_TIMER=30
+W_TIMER=40
 echo "==> Waiting for server to boot for $W_TIMER seconds..."
 STEP=$((W_TIMER / 3))
 
@@ -149,7 +149,9 @@ $SUDO env DEBIAN_FRONTEND=noninteractive apt-get install -y \
   dnsutils \
   traceroute \
   tcpdump \
-  qrencode
+  qrencode \
+  tmux \
+  btop
 
 echo "==> Adding Docker official GPG key"
 
